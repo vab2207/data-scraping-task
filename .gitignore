@@ -1,0 +1,5 @@
+venv/
+browsers/
+drivers/
+__pycache__/
+*.pyc
