@@ -10,13 +10,12 @@ def insert_results_from_json():
 
     with open(JSON_FILE, "r", encoding="utf-8") as f:
         all_results = json.load(f)
-
     for entry in all_results:
         user = entry["input_user"]
 
         for site_result in entry["results"]:
             db.insert_result(user, site_result)
-
+            
     db.close()
     print("JSON data inserted into MySQL successfully")
 

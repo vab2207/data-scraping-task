@@ -24309,7 +24309,7 @@
     "input_user": {
       "firstname": "ROBERT",
       "lastname": "CHAMBERS",
-      "address": NaN,
+      "address": "-",
       "city": "PORTLAND",
       "state": "OR",
       "zipcode": "97230",

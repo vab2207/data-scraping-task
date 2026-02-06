@@ -28,7 +28,7 @@ if __name__ == "__main__":
     for idx, user in enumerate(users, start=1):
         print(f"\nProcessing user {idx}/{len(users)}")
 
-        # ✅ DEFINE user_result BEFORE USING IT
+        #defining the user
         user_result = {
             "input_user": user,
             "results": []
