@@ -17,8 +17,7 @@ def save_results(results):
 
 
 if __name__ == "__main__":
-    # LIMIT USERS FOR TESTING
-    users = read_users_from_excel("input/TEST_USERS.xlsx")[:5]
+    users = read_users_from_excel("input/TEST_USERS.xlsx")
 
     all_results = []
 

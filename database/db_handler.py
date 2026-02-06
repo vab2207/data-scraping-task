@@ -1,4 +1,3 @@
-# database/db_handler.py
 
 import mysql.connector
 import json

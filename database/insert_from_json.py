@@ -1,4 +1,3 @@
-# database/insert_from_json.py
 
 import json
 from database.db_handler import DBHandler
